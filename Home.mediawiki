@@ -6,7 +6,7 @@ Go there for the whole story, or for Dutch.
 English introduction
 
 # [[What is ciforth?|What is ciforth?]]
-# [[eigenschappen|https://forth.hcc.nl/w/Ciforth/Properties?setlang=en]]
+# [[eigenschappen|https://forth.hcc.nl/w/Ciforth/eigenschappen?setlang=en]]
 # [[Documentation|https://forth.hcc.nl/w/Ciforth/Documentatie?setlang=en]]
 # [[Testing|https://forth.hcc.nl/w/Ciforth/HetTesten?setlang=en]]
 # [[Real programs|https://forth.hcc.nl/w/Ciforth/RealPrograms?setlang=en]]

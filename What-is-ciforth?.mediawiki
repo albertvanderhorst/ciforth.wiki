@@ -1,0 +1,48 @@
+(:notitle:)
+
+(:if lang nl:)
+!!Wat is ciforth?
+
+ciforth is een "common Intel" Forth, een Forth dus die op alle Intel systemen werkt.
+
+Waarom Intel? Dit hangt samen met de manier waarop de Forth geprogrammeerd is. Forth systemen worden geprogrammeerd in assembler, in C, of in Forth zelf.
+De systemen die je kent van de Forth gg zijn allemaal geschreven in Forth, waarvoor vaak de hoogdravende naam MetaForth gebruikt wordt. De oude Forth (waarin geprogrammeerd is) is vaak allerbelabberst gedocumenteerd, hoe goed de nieuwe Forth ook is. Forth-en geschreven in C en assembler zijn tenminste gebaseerd op externe tools, die in zeer goede kwaliteit aanwezig zijn. Een Forth in C heeft bovendien het voordeel dat het portable is over alle systemen die dezelfde c-library hebben, zoals bijvoorbeeld [@gforth@] dat op alle Linux en veel Windows systemen draait.
+
+Een assembler Forth is ook goed portable, maar een assembler programma is nu eenmaal geschreven op een bepaalde processor.
+ciforth is geprogrammeerd in assembler, in dit geval de Intel. Het kan dus alleen gebouwd worden voor Intel gebaseerde systemen: Intel Linux, Windows en MSDOS. Ze heten dan [@lina@] , [@wina@] en [@mina@].
+
+We onderscheiden subroutine bedrade, direct bedrade en indirect bedrade Forth's, in volgorde van snelheid en omgekeerde volgorde van flexibiliteit.
+ciforth is indirect bedraad. Dit heeft te maken met de andere betekenis van ciforth: computer intelligence Forth. Het moet een Forth zijn die a.h.w. zichzelf kan begrijpen, en modificeren.
+(:ifend:)
+
+(:if lang en:)
+!!What is ciforth?
+
+ciforth is a "common Intel" Forth, so a Forth that runs on all Intel systems.
+
+Why Intel? This results from the way this Forth is programmed. Forth system
+are programmed in assembler, in C, or in Forth itself.
+The systems you know from the Forth gg are all written in Forth,
+which is indicated by the theatrical name MetaForth.
+The old Forth (the one where in the program is written) and especially the metacompilation
+program sometimes lacks in documentation, however good the new Forth may be.
+Forth's written in in C or assembler at least are based on external tools
+that are present in good quality. 
+A Forth in C has also an advantage to be portable over all systems that have the same 
+c-library . An example is [@gforth@] that runs on all Linux and many
+Windows systems.
+
+An assembler Forth also has good portability, but an assembler program is by nature 
+tied to a specific processor.
+ciforth is programmed in assembler, in this case the Intel. 
+It can only be build for
+Intel based systems: Intel Linux, Windows and MSDOS.
+Their names are  [@lina@] , [@wina@] en [@mina@].
+
+We know subroutine threaded, direct threaded and indirect threaded Forth's, 
+in order of speed and reverse order of flexibility.
+ciforth is indirect threaded. This is related to an other meaning of ciforth: 
+computer intelligence Forth. It must be a Forth that can understand itself and modify itself.
+(:ifend:)
+
+

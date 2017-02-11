@@ -8,7 +8,7 @@ English introduction
 # [[What is ciforth?|What is ciforth?]]
 # [[eigenschappen|Properties]]
 # [[Documentatie|Documentation]]
-# [[Het testen|Testing]]
+# [[Het testen|https://forth.hcc.nl/w/Ciforth/Testing]]
 # [[Real programs]]
 # [[The LAB library mechanism]]
 # [[A drag and drop secret]]

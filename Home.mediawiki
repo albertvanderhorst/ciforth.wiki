@@ -6,10 +6,10 @@ Go there for the whole story, or for Dutch.
 English introduction
 
 # [[What is ciforth?|What is ciforth?]]
-# [[eigenschappen|Properties]]
-# [[Documentatie|Documentation]]
+# [[eigenschappen|//forth.hcc.nl/w/Ciforth/Properties?setlang=en]]
+# [[Documentatie|//forth.hcc.nl/w/Ciforth/Documentatie?setlang=en]]
 # [[Testing|https://forth.hcc.nl/w/Ciforth/HetTesten?setlang=en]]
-# [[Real programs]]
+# [[Real programs|https://forth.hcc.nl/w/Ciforth/Realprograms?setlang=en]]
 # [[The LAB library mechanism]]
 # [[A drag and drop secret]]
 # [[Command lines and arguments]]

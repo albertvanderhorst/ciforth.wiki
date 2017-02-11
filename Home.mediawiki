@@ -9,7 +9,7 @@ English introduction
 # [[eigenschappen|//forth.hcc.nl/w/Ciforth/Properties?setlang=en]]
 # [[Documentatie|//forth.hcc.nl/w/Ciforth/Documentatie?setlang=en]]
 # [[Testing|https://forth.hcc.nl/w/Ciforth/HetTesten?setlang=en]]
-# [[Real programs|https://forth.hcc.nl/w/Ciforth/Realprograms?setlang=en]]
+# [[Real programs|https://forth.hcc.nl/w/Ciforth/RealPrograms?setlang=en]]
 # [[The LAB library mechanism]]
 # [[A drag and drop secret]]
 # [[Command lines and arguments]]

@@ -1,3 +1,7 @@
+This is a copy of a wiki at https://forth.hcc.nl/w/Ciforth/Ciforth
+
+I've copied only the first section.
+Go there for the whole story, or for Dutch.
 
 English introduction
 

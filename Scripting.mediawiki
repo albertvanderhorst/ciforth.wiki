@@ -28,6 +28,8 @@ or the first typo will end the session
 You can not pass other options than -s. However an enhanced lina can be saved using SAVE-SYSTEM and used as an interpreter.
 
 The following may be useful in a script, but requires WANTED .
-# GET-ENV : Transforms the name of an Unix environment variable into its content.  `` "HOME" GET-ENV TYPE '' gives "home/albert"
+# GET-ENV : Transforms the name of an Unix environment variable into its content.  
+   "HOME" GET-ENV TYPE 
+gives "home/albert"
 
 All other facilities are available, provided the library is available to the script. This requires some care if you pass the script to a system where a different version of lina is installed. In that case a solution may be to pass the library forth.lab along with the script.

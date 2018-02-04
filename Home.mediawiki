@@ -19,6 +19,6 @@ English introduction
 # [[Integrated Developent Environment|https://forth.hcc.nl/w/Ciforth/IntegratedDevelopentEnvironment?setlang=en]]
 
 Special subjects.
-# [[Not really a FAQ|NAQ]]
-# [[Microsoft DLL calls|DLL]]
+# [[NAQ|NAQ]] : Not really a FAQ
+# [[DLL|DLL]] : Microsoft DLL calls
 #  

@@ -1,8 +1,17 @@
 This is instead of a FAQ : never asked questions. Nobody ever has asked those questions, but I throw these answers at you because you may need to know.
 
+If I load floating point without the assembler by WANT -fpwa- I get
+
+-fpwa- : (WARNING) NOT PRESENT, THOUGH WANTED  
+
+Is there something wrong?
+
+Nothing is wrong. A word that is wanted is looked up in the index line and a corresponding block 
+is loaded until it is present. However -fpwa- is symbolic to mark all words of the floating point wordset. So although it pulls in a lot, afterwards the word -fpwa- itself is not present.
+
 Why doesn't ciforth have VOCABULARY?
 
-VOCABULARY is non-standard, so I replaced it wiht NAMESPACE that saves ALSO.
+VOCABULARY is non-standard, so I replaced it with NAMESPACE that saves ALSO.
 If you insist you can WANT VOCABULARY
 
 

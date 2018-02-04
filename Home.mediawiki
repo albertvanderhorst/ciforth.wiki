@@ -17,3 +17,8 @@ English introduction
 # [[Making a  program|https://forth.hcc.nl/w/Ciforth/MakingAProgram?setlang=en]]
 # [[Installation|https://forth.hcc.nl/w/Ciforth/Installation?setlang=en]]
 # [[Integrated Developent Environment|https://forth.hcc.nl/w/Ciforth/IntegratedDevelopentEnvironment?setlang=en]]
+
+Special subjects.
+# [[Not really a FAQ|NAQ]]
+# [[Microsoft DLL calls|DLL]]
+#  

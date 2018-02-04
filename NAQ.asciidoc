@@ -1,0 +1,6 @@
+This is instead of a FAQ : never asked question.
+
+Why doesn't ciforth have VOCABULARY?
+VOCABULARY is non-standard, so I replaced it wiht NAMESPACE that saves ALSO.
+If you insist you can WANT VOCABULARY
+

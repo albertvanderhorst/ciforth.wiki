@@ -1,0 +1,31 @@
+Scripting is generally done with a script. In linux a script starts with 
+    #!/usr/bin/lina -s
+The hash-bang is necessary and the script must be made executable with 
+    chmod +x script.forth
+
+The internal working is such that the name of the script is passed to the lina as source. First screen 19 (^S) is load, which brings in facilities. Then the first line of the script is removed and the remainder of the lines interpreted.
+
+For actual values in the following let us assume the script is invoked as
+  script.forth one two three
+
+Among the facilities are:
+
+# WANTED WANT : of course
+# ARGC : the number of arguments passed to the script. In this case 4.
+# ARG[] : The N-th argument. So " 2 ARG[] TYPE " prints "two"
+# ARGV : A row of pointers to the arguments. Arguments are c-strings,.i.e. they end with a zero byte.
+# Z$@ : Typing a c- string. " ARGV CELL+ Z$@ TYPE " will print "one". "ARGV C$.S" prints all arguments.
+# C$.S : "ARGV C$.S" prints all arguments.
+
+# IF BEGIN DO : all control structures are available without the need to include them in a definition
+# : CONSTANT VARIABLE : of course you can define new Forth words
+
+# Standard in and standard out work as expected. The program ends with the execution of the last word.
+# Unless you take special measures every exception aborts the program
+# You can invoke QUIT to get a REPL (read evaluate print loop).
+
+You can not pass other options than -s. However an enhanced lina can be save using SVAE-SYSTEM and used as an interpreter.
+
+The following may be useful in a script, but requires WANTED .
+# GET-ENV : Turns the name of an Unix environment variable into its content.  " HOME GET-ENV TYPE " gives "home/albert"
+All other facilities are available, provided the library is available to the script. This requires some care if you pass the script to a system where a different version of lina is installed. In that case a solution may be to pass the library forth.lab along with the script.

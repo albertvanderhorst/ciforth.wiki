@@ -21,4 +21,18 @@ English introduction
 Special subjects.
 # [[NAQ|NAQ]] : Not really a FAQ
 # [[DLL|DLL]] : Microsoft DLL calls
-#  
+
+Library facilities
+An overview of all available library facilities can be had by `` 1 300 INDEX ''
+Some are perfectly usable from the comment in the blocks, which can be viewed by
+e.g. `` LOCATE PRIME? ''.
+# [[MERGESORT]] : A sort facility for linked lists  
+# [[ASSEMBLER]] : The Pentium assembler
+# [[QSORT]] : A general purpose sort for structs
+# [[Integer arithmetic]] : Some special functions
+# [[Modulo arithmetic]] : Operations modulo a fixed number
+# [[Floating point]] : Floating Point
+# [[Benchmarks]] : Speed and functionality test, profiling
+# [[Multi-tasking]] : Cooperative and preemptive multitasking
+# [[Scripting]] : Auxiliaries for scripts and stand alone programs
+# [[SEE]] : Decompiler

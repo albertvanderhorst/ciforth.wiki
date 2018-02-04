@@ -23,9 +23,10 @@ Special subjects.
 # [[DLL|DLL]] : Microsoft DLL calls
 
 Library facilities
-An overview of all available library facilities can be had by `` 1 300 INDEX ''
-Some are perfectly usable from the comment in the blocks, which can be viewed by
-e.g. `` LOCATE PRIME? ''.
+
+An overview of all available library facilities can be had by " 1 300 INDEX "
+Some words are perfectly usable from the comment in the blocks, which can be viewed by
+e.g. " LOCATE PRIME? ".
 # [[MERGESORT]] : A sort facility for linked lists  
 # [[ASSEMBLER]] : The Pentium assembler
 # [[QSORT]] : A general purpose sort for structs

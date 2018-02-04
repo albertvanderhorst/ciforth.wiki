@@ -2,7 +2,7 @@ This is instead of a FAQ : never asked questions. Nobody ever has asked those qu
 
 Why doesn't INCLUDE work?
 
-In case you didn't notice, INCLUDE is not a standard word. Apparently you didn't try `` lina -e'' or `` WANT INCLUDE'' which means you really must read the tutorial chapter for your brand of ciforth.
+In case you didn't notice, INCLUDE is not a standard word. Apparently you didn't try '' lina -e'' or `` WANT INCLUDE '' which means you really must read the tutorial chapter for your brand of ciforth.
 
 Why is ciforth using upper case?
 

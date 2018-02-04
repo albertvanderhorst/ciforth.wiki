@@ -1,0 +1,7 @@
+Old version of wina (before 5.0.0) used DPMI for interfacing with the operatings system. This was severely limiting and no longer supported by Microsoft. Since 5.0.0 interfacing is done by DLL calls. The use of facilities by wina is only limited by the availability of documentation for those facilities.
+
+Introduction
+
+DLL , dynamic link library, is the Microsoft implementation of shared libraries. The library code is not present in to the program (static linking), but it is pulled in at run time, possibly used by several programs at the same time. This is accomplished by two mechanisms. Connection with the most basic code is established during the loading of the executable and called indirectly. Other code is connected to during the running of the program and is called directly. That also means that a DLL library need not be present on the compilation computer, merely on the computer where it is to run. If it is not, this leads to runtime errors.
+
+ 

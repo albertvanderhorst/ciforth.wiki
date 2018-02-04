@@ -1,12 +1,15 @@
 This is instead of a FAQ : never asked questions. Nobody ever has asked those questions, but I throw these answers at you because you may need to know.
 
+Why doesn't INCLUDE work?
+
+In case you didn't notice, INCLUDE is not a standard word. Apparently you didn't try `` lina -e'' or `` WANT INCLUDE'' which means you really must read the tutorial chapter for your brand of ciforth.
 
 Why is ciforth using upper case?
 
 A standard program must use standard words in upper case. Otherwise it has an "environmental dependancy". A way to make this go away is to make a Forth case-insensitive. I hate that, e.g. uppercase Chinese or Arabic makes no sense.
 You can do `` WANT CASE-INSENSITIVE '' if you must. I myself use it during development for less typo's.
 
-If I load floating point without the assembler by WANT -fpwa- I get
+If I load floating point without the assembler by `` WANT -fpwa-  '' I get
 
 -fpwa- : (WARNING) NOT PRESENT, THOUGH WANTED  
 
@@ -25,7 +28,7 @@ My files don't INCLUDE like I'm used to. I get crashes. What's up?
 
 The simple Forth kernel loads files in one go, for speed and simplicity.
 If your program assumes line by line buffering for a file, strange things may happen. It crashes or it just doesn't work.
-You can force line by line loading and a classic REFILL by WANT INCLUDE-FILE . From then on, INCLUDED and INCLUDE are based on INCLUDE-FILE.
+You can force line by line loading and a classic REFILL by `` WANT INCLUDE-FILE '' . From then on, INCLUDED and INCLUDE are based on INCLUDE-FILE.
 This also allows to REPOSITION-FILE in a source, something that is not endorsed by the standard.
 
 REFILL doesn't work, not even after WANT REFILL. What's up?

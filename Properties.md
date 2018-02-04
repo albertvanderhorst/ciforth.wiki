@@ -1,1 +1,0 @@
-https://forth.hcc.nl/w/Ciforth/Eigenschappen?setlang=en

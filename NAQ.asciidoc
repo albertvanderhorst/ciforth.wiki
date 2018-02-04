@@ -1,6 +1,11 @@
-This is instead of a FAQ : never asked question.
+This is instead of a FAQ : never asked questions. Nobody ever has asked those questions, but I throw these answers at you because you may need to know.
 
 Why doesn't ciforth have VOCABULARY?
 VOCABULARY is non-standard, so I replaced it wiht NAMESPACE that saves ALSO.
 If you insist you can WANT VOCABULARY
 
+My files don't INCLUDE like I'm used to. I get crashes. What's up?
+The simple Forth kernel loads files in one go, for speed and simplicity.
+If your program assumes line by line buffering for a file, strange things may happen.
+You can force line by line loading and a classic REFILL by WANT INCLUDE-FILE .
+This also allows to REPOSITION-FILE in a source, something that is not endorsed by the standard.

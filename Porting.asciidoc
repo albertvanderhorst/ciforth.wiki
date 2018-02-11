@@ -1,0 +1,33 @@
+With the DPANS standard of 1994 it has become the expectation that Forth programs are portable. Certainly many programs will run on fat Forth's like iforth gforth swiftForth and MPEForth unaltered or with small adaptations.
+
+There are a few reasons why the situation with ciforth is more difficult:
+# The i/o model of ciforth is simpler to the point of almost violating the standard, and certainly violating certain expectation
+# many words are missing from the kernel
+# ciforth is case-sensitive
+# out of the box there is a security mechanism that prevent some standard construction.
+
+The missing words are the most easily solved. 
+    WANT XXX YYY
+will add the words XXX and YYY from the library. It will load the appropriate version and it will do so in a way that doesn't conflict with other words loaded.
+
+If the program is case-sensitive in principle, it is best to make it cleanly so. Mostly the problem is that the program uses standard words and hex numbers in lower case. The whole behaviour of ciforth is altered by invoking CASE-INSENSITIVE which is not in the kernel, but must be loaded.
+
+The security is silenced by " WANT -plain-control- "
+
+Traditionally Forth included files line by line. This allows certain manipulation within a line such as to allow recompilation of already parsed text. " WANT INCLUDE-FILE " and maybe " WANT >IN " may solve.
+
+" -traditional- " is a fictitious target that pulls in a reasonable set of the above words.
+
+Compiling noforth as an example.
+
+http://home.hccnet.nl/anij/nof/noforth.html
+is an example of a largish program with many traditional assumptions.
+
+   WANT 2>R ?EXIT /STRING >IN
+   WANT COMPARE MARKER
+   WANT TIME&DATE TRUE UMIN SEARCH-WORDLIST SLITERAL  VALUE
+
+   \ Important organisational changes
+   WANT -traditional-
+
+   "CASE-INSENSITIVE" WANTED       CASE-INSENSITIVE

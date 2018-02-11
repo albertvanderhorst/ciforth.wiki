@@ -1,6 +1,6 @@
 With the DPANS standard of 1994 it has become the expectation that Forth programs are portable. Certainly many programs will run on fat Forth's like iforth gforth swiftForth and MPEForth unaltered or with small adaptations.
 
-There are a few reasons why the situation with ciforth is more difficult:
+There are a few reasons why the situation with ciforth is more difficult.
 
 # The i/o model of ciforth is simpler to the point of almost violating the standard, and certainly violating certain expectation
 
@@ -28,7 +28,7 @@ The security is silenced by " WANT -plain-control- "
 
 Traditionally Forth included files line by line. This allows certain manipulation within a line such as to allow recompilation of already parsed text. " WANT INCLUDE-FILE " and maybe " WANT >IN " may solve this. ciforth's parse-pointer PP behaves differently than >IN , so manual adaptations cannot always be avoided.
 
-" -traditional- " is a symbolic that pulls in a reasonable set of the above words.
+" -traditional- " is a symbolic target that pulls in a reasonable set of the above words.
 
 Compiling noforth as an example.
 

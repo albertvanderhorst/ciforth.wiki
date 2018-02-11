@@ -4,4 +4,11 @@ Introduction
 
 DLL , dynamic link library, is the Microsoft implementation of shared libraries. The library code is not present in to the program (static linking), but it is pulled in at run time, possibly used by several programs at the same time. This is accomplished by two mechanisms. Connection with the most basic code is established during the loading of the executable and called indirectly. Other code is connected to during the running of the program and is called directly. That also means that a DLL library need not be present on the compilation computer, merely on the computer where it is to run. If it is not, this leads to runtime errors.
 
+Compiled programs
+
+If a compiled program is to be transported to run on a different computer there are a few caveats.
+Of course any library that is used must be either delivered with the program, or already present on 
+the target computer. However that is not all. Getting an address to be called from that library must be postponed to time the program runs on the target. This is accomplished by filling in a CONSTANT with that address, the first time it is called. So one must refrain from calling that same function already during compilation. This sounds strange in the context of a c-program, but in the context of Forth it isn't at all. E.g. one may need an environment variable during compilation, and also the compiled program uses environment variables.
+This can be solved by NAMESPACE's. During compilation one keeps the GET-ENV facility in a separate NAMESPACE which is made unavailable to the target program. HIDE too can force recompilation of a word. A third posibility is the explicit reloading of the block where the facility resides. 
+
  

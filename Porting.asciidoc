@@ -22,12 +22,17 @@ Compiling noforth as an example.
 
 http://home.hccnet.nl/anij/nof/noforth.html
 is an example of a largish program with many traditional assumptions.
+The following prelude made it loadable on ciforth.
 
    WANT 2>R ?EXIT /STRING >IN
    WANT COMPARE MARKER
    WANT TIME&DATE TRUE UMIN SEARCH-WORDLIST SLITERAL  VALUE
-
+   \
    \ Important organisational changes
    WANT -traditional-
-
+   \
    "CASE-INSENSITIVE" WANTED       CASE-INSENSITIVE
+
+You can see that the words to be added go first. Then comes the symbolic target -traditional- which forces line by line compilation and prevents spurious error messages. Case-insensitivity is added last, giving ciforth the most chance to detect miss-spelled words in its own source libraries.
+
+

@@ -1,0 +1,53 @@
+hilosophy behind this yet another language
+
+One of the greatest successes of free software of the 80's
+and probably of all time was the edition of the FIG-forth
+series of Forth implementation for virtually all processors
+in existence.
+
+The reason for this success was the minimality of the tools
+needed to built your own language; it was the Ikea furniture
+idea applied to computing. An assembler is the absolute
+minimum tool to built a compiler. What FIG-Forth did was
+make the compilers available as an assembler listing in
+a language such as defined by the manufacturer of the processor.
+In the amateurs world of the early 80's era everybody was either
+contented with the limitations of BASIC, or knew at least the basics
+of machine language. (Until Turbo Pascal came along.).
+
+Distribution of these Forth's was in the form of printed
+listings. After a weekend of typing you had your own Forth.
+(Modems? What modems? )
+
+We all know that the GNU c-compiler is written in itself.
+NOT! A considerable amount of knowledge of the machine language
+goes into the compiler.
+Now, the less advanced features are available
+in a language, the more it becomes apparent that assembly is
+unavoidable. Where it is unavoidable anyway, it makes sense to
+write a very simple language like Forth in assembler.
+Not leaning on C, you miss out on all the knowledge built in
+in GNU c with respect to optimisation, read speed.
+Realistically this just means that you miss all the complicated
+stuff that makes a modern compiler all but impossible to
+understand, let alone modify.
+
+So we present here a compiler where you only need an understanding of
+the processor at hand, a single language, in a single file, all veils
+off. Want to rename "MOD" into a Python-like "%"? That'll be done
+before you could even find out how to download the source of
+GNU c.
+
+How do we get there?
+
+The FIG-Forth people had a bootstrap mechanism. With Forth running
+on their base machine, they had a tool called a meta-compiler that
+generated the Forth for another machine. What you had to do yourself
+was adapt the code to read a key-press on your machine and such.
+The mechanism in ciforth is simpler, because there is only
+this one processor, i86.
+Furthermore the selection of how to get a keypress on a linux
+system versus on a Windows system is done for you by pre-processing
+using `m4'. So what you get on a Linux system is an assembler
+source. Then you can build the Forth by one commands, at most two,
+invoking the assembler and possibly a linker.

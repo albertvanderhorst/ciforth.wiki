@@ -1,4 +1,4 @@
-hilosophy behind this yet another language
+Philosophy behind this yet another language
 
 One of the greatest successes of free software of the 80's
 and probably of all time was the edition of the FIG-forth
@@ -6,7 +6,7 @@ series of Forth implementation for virtually all processors
 in existence.
 
 The reason for this success was the minimality of the tools
-needed to built your own language; it was the Ikea furniture
+needed to built your own language; it was the Ikea furniturebehind this yet another language
 idea applied to computing. An assembler is the absolute
 minimum tool to built a compiler. What FIG-Forth did was
 make the compilers available as an assembler listing in
@@ -20,8 +20,9 @@ listings. After a weekend of typing you had your own Forth.
 (Modems? What modems? )
 
 We all know that the GNU c-compiler is written in itself.
-NOT! A considerable amount of knowledge of the machine language
-goes into the compiler.
+NOT! A considerable amount the machine language
+goes into the compiler, and a yet greater amount of specific machine
+knowledge.
 Now, the less advanced features are available
 in a language, the more it becomes apparent that assembly is
 unavoidable. Where it is unavoidable anyway, it makes sense to

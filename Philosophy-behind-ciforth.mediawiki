@@ -6,7 +6,7 @@ series of Forth implementation for virtually all processors
 in existence.
 
 The reason for this success was the minimality of the tools
-needed to built your own language; it was the Ikea furniturebehind this yet another language
+needed to built your own language; it was the Ikea furniture
 idea applied to computing. An assembler is the absolute
 minimum tool to built a compiler. What FIG-Forth did was
 make the compilers available as an assembler listing in
@@ -44,10 +44,10 @@ How do we get there?
 The FIG-Forth people had a bootstrap mechanism. With Forth running
 on their base machine, they had a tool called a meta-compiler that
 generated the Forth for another machine. What you had to do yourself
-was adapt the code to read a key-press on your machine and such.
+was adapt the code to display a text on your machine and such.
 The mechanism in ciforth is simpler, because there is only
 this one processor, i86.
-Furthermore the selection of how to get a keypress on a linux
+Furthermore the selection of how to display a text on a linux
 system versus on a Windows system is done for you by pre-processing
 using `m4'. So what you get on a Linux system is an assembler
 source. Then you can build the Forth by one commands, at most two,

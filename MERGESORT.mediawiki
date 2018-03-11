@@ -3,11 +3,12 @@ Mergesort
 The stack diagram is ( list1 comparison-XT link-XT -- list2 )
 
 A mergesort requires objects that have a link-field. During merging those link-fields are altered.
+list objects are pointers, representing the first object of a sublist. Following the links one must arrive at a null pointer.
 
 A comparison-XT takes two list-objects and returns a flag, meaning the first object is smaller.
 link-xt turns an object into its link-field
-The list1 argument is a pointer, representing the first object. Following the links one must arrive at a null pointer.
-After sorting list1 may no longer be the first object so mergesort returns list2 , a first object  with respect the the comparison.
+The list1 argument is a pointer to first object, representing the whole list. 
+After sorting list1 may no longer be the first object, so mergesort returns list2 , a first object  with respect the the comparison.
 
 Example 
 
@@ -19,8 +20,8 @@ We can compare two dictionary entry addresses in ciforth by
  
 >LFA is a suitable word to serve as a link-xt
 
-Now the distionary can be sorted alphabetically by
+Now the dictionary can be sorted alphabetically by
 
-   'FORTH >WID >LFA @   'NAMES< '>LFA MERGE-SORT   'FORTH >WID >LFA !                     
+   'FORTH >WID >LFA @   'NAMES< '>LFA MERGE-SORT   'FORTH >WID >LFA !
 
 This illustrates a general trait of this sorting, the head of the list must be stored somewhere to be useful.

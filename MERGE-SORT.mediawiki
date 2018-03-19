@@ -1,6 +1,6 @@
 Mergesort
 
-The stack diagram is ( list1 comparison-XT link-XT -- list2 )
+The stack diagram of MERGE-SORT is ( list1 comparison-XT link-XT -- list2 )
 
 A mergesort requires objects that have a link-field. During merging those link-fields are altered.
 list objects are pointers, representing the first object of a sublist. Following the links one must arrive at a null pointer.
@@ -24,4 +24,4 @@ Now the dictionary can be sorted alphabetically by
 
    'FORTH >WID >LFA @   'NAMES< '>LFA MERGE-SORT   'FORTH >WID >LFA !
 
-This illustrates a general trait of this sorting, the head of the list must be stored somewhere to be useful.
+This illustrates a general trait of this sorting, the head of the list must be stored somewhere to be useful. Otherwise, in the example a part of the FORTH namespace would be locked out, and Forth would have become unusable. 

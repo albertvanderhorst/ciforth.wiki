@@ -1,4 +1,5 @@
-This is a copy of a wiki at https://forth.hcc.nl/w/Ciforth/Ciforth
+The introduction is a copy of a wiki at https://forth.hcc.nl/w/ciforth/ciforth
+with addition of special subjects, some still T.B.S.
 
 I've copied only the first section to the github wiki.
 The other chapters are just a reference to the main page.

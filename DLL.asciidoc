@@ -1,4 +1,4 @@
-Old version of wina (before 5.0.0) used DPMI for interfacing with the operatings system. This was severely limiting and no longer supported by Microsoft. Since 5.0.0 interfacing is done by DLL calls. The use of facilities by wina is only limited by the availability of documentation for those facilities.
+Old version of wina (before 5.0.0) used DPMI for interfacing with the Microsoft's operatings system such as Windows XP. This was severely limiting and no longer supported by Microsoft. Since 5.0.0 interfacing is done by DLL calls. The use of facilities by wina is only limited by the availability of documentation for those facilities.
 
 Introduction
 

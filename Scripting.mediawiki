@@ -33,3 +33,6 @@ The following may be useful in a script, but requires WANTED .
 gives "home/albert"
 
 All other facilities are available, provided the library is available to the script. This requires some care if you pass the script to a system where a different version of lina is installed. In that case a solution may be to pass the library forth.lab along with the script.
+
+IMPORTANT NOTE:
+options can only be interpreted if there is a library present. So you cannot ship a script to a computer that has not installed the correct version of lina. 

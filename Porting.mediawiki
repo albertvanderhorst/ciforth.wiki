@@ -1,4 +1,4 @@
-With the DPANS standard of 1994 it has become the expectation that Forth programs are portable. Certainly many programs will run on fat Forth's like iforth gforth swiftForth and MPEForth unaltered or with small adaptations.
+With the DPANS standard of 1994 it has become the expectation that Forth programs are portable. Certainly many programs will run on fat Forth's (like iforth gforth swiftForth and MPEForth) unaltered or with small adaptations.
 
 There are a few reasons why the situation with ciforth is more difficult.
 
@@ -22,7 +22,7 @@ will add the words XXX and YYY from the library. It will load the appropriate ve
 
 will load a non-standard traditional usage of wordlists.
 
-If the program is case-sensitive in principle, it is best to make it cleanly so. Mostly the problem is that the program uses standard words and hex numbers in lower case and that would mean to many changes. The whole behaviour of ciforth is altered by invoking CASE-INSENSITIVE . This word is not in the kernel, but must be loaded.
+If the program is case-sensitive in principle, it is best to make it cleanly so. Mostly the problem is that the program uses standard words and hex numbers in lower case and that would mean too many changes. The whole behaviour of ciforth is altered by invoking CASE-INSENSITIVE . This word is not in the kernel, but must be loaded.
 
 The security is silenced by " WANT -plain-control- "
 

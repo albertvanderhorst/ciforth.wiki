@@ -5,16 +5,19 @@ The stack diagram of MERGE-SORT is ( list1 comparison-XT link-XT -- list2 )
 A mergesort requires objects that have a link-field. During merging those link-fields are altered.
 list objects are pointers, representing the first object of a sublist. Following the links one must arrive at a null pointer.
 
-A comparison-XT takes two list-objects and returns a flag, meaning the first object is smaller.
-link-xt turns an object into its link-field
 The list1 argument is a pointer to first object, representing the whole list. 
 After sorting list1 may no longer be the first object, so mergesort returns list2 , a first object  with respect the the comparison.
+
+A comparison-XT takes two list-objects and returns a flag, meaning the first object is smaller.
+
+link-xt turns an object into its link-field.
+
 
 Example 
 
 We can compare two dictionary entry addresses in ciforth by   
                      
-   \ For DEA1 and DEA2 return "xt IS lower".       
+   \ For DEA1 and DEA2 return "dea1 IS lower".       
        : GET-NAME >NFA @ $@   ;  \ Aux. For DEA, return NAME.      
    : NAMES< SWAP >R GET-NAME    R> GET-NAME    COMPARE 0 < ;      
  

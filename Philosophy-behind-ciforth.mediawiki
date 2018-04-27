@@ -26,7 +26,7 @@ knowledge.
 Now, the fewer advanced features are available
 in a language, the more it becomes apparent that assembly is
 essential.
- Where it is unavoidable anyway, it makes sense to
+Where it is unavoidable anyway, it makes sense to
 write a very simple language like Forth fully in assembler.
 Not leaning on C, you miss out on all the knowledge built in
 in GNU c with respect to optimisation, read speed.
@@ -42,10 +42,12 @@ GNU c.
 
 How do we get there?
 
-The FIG-Forth people had a bootstrap mechanism.An example of this
-is present on github for the Apple II, https://github.com/xxx/figforth.
- With Forth running
-on their base machine, they had a tool called a meta-compiler that
+The FIG-Forth people had a bootstrap mechanism. 
+One of the most canonical way to bootstrap (for the Apple II)
+is present on github , 
+  https://github.com/ForthHub/FIG-Forth
+With Forth running on their base machine, 
+they had a tool called a meta-compiler that
 generated the Forth for another machine. What you had to do yourself
 was adapt the code to display a text on your machine and such. 
 The mechanism in ciforth is simpler, because there is only

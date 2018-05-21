@@ -40,3 +40,13 @@ I cannot get some control structures to work. I get error 19 or 20. What's up?
 
 ciforth protects from common mistakes. This also refuses some control structures that are legal, but unusual.
 After WANT -plain-control- all control words are forcibly reloaded in an unprotected form, even if they already were.
+
+This modulo calculation is very time critical, can I get more speed?
+
+You can get more speed by inlining definitions. One way is to replace ":" by ":I" . A useful trick which 
+doen't require to change the source is temporarily adding the INLNING name space to the search order.
+
+   "INLINING" WANTED 
+   INLINING  "XGCD" WANTED PREVIOUS
+
+Now for really serious (speed) optimisation, you've to wait for an optimisater to be implemented. 

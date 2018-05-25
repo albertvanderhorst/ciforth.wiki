@@ -52,9 +52,13 @@ doen't require to change the source is temporarily adding the INLNING name space
 Now for really serious (speed) optimisation, you've to wait for an optimisater to be implemented. 
 
 After 
+
     MARK-TIME 1000 MS ELAPSED .uS
-I get .uS
+
+I get 
+
    -72433 uS  OK
+
 What is that?
 
 That is the negative clock syndrome. If you have a 4 Ghz machine and use a 32 bit Forth you can't count the clockticks in one second without overflow. A 64 bit Forth is more appropriate for such a system. If course 100 MS gives a much more reasonable results too.

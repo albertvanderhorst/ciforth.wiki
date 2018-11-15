@@ -22,6 +22,7 @@ English introduction
 Special subjects.
 # [[NAQ|NAQ]] : Not really a FAQ
 # [[DLL|DLL]] : Microsoft DLL calls
+# [[DLL-the-internal-working|DLL-the-internal-working]] : The internal working of ciforth w.r.t. DLL
 # [[Porting|Porting]] : Compiling an existing program.
 
 Library facilities

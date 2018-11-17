@@ -1,0 +1,9 @@
+There are two kinds of multi-tasking in ciforth, cooperative and preemptive.
+
+A task is identified by its return stack pointer. The user variable pointer is derived from the return stack pointer by a masking operation, needed because the return stack changes. This pointer is aligned to TASK/4 which must be a power of 2. Apart from the space wasted in alignment, a task needs a space of TASK bytes, which -- for parallel tasks -- is allocated in the dictionary. This implies that this space can be recovereded using FORGET as long as the task is not running.
+A task area consist of the data stack,the terminal input buffer, the return stack and the user variables area in that order.
+For the main task this means that the stack is large, only limited by dictionary space. 
+Each task can has its own terminal I/O.
+
+Cooperative task are the easiest. It consists of a table of the return stack pointers of the task. To switch the data stack pointer is saved on the return stack, the return stack is saved in its place in the table, and the next return stack is fetched from the table, then the data stack is popped from the return stack. (You may note that in order to do that the data stack of the previous task is still used. That means no funny business in using stack.) That is all, the continuation is there on the return stack. It is used automatically, because the switch word PAUSE-COD is high level and in invoking it, the address past its call is saved there.
+To remember the place in the table of the current task, one needs a global variable, common to all tasks.

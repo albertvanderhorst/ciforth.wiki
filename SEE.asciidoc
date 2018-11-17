@@ -11,9 +11,9 @@ An example of SEE LIST :
 
   : LIST   
   BASE   @   >R   DECIMAL   SCR   !   
-  [ "SCR # " ] DLITERAL TYPE   SCR   @   .   SCR   @   BLOCK   B/BUF   0000,0000,0000,0010 0   
-  DO 0000,0000,0000,000A $/   CR   I   0000,0000,0000,0002 .R   SPACE   TYPE   
-  LOOP 2DROP   R>   BASE   !   
+  [ "SCR # " ] DLITERAL TYPE  SCR  @  .  SCR  @  BLOCK  B/BUF  0000,0000,0000,0010 0   
+  DO 0000,0000,0000,000A $/  CR  I  0000,0000,0000,0002 .R  SPACE  TYPE   
+  LOOP 2DROP   R>  BASE  !   
   ;
 
 As can be seen from this example, there is a good chance that cut and paste from the decompiled code works.

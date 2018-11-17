@@ -8,6 +8,7 @@ shows a decompiled source, which can be e.g.
 The source of colon definitions is given as a sequence of names, but it also understands branches, do-loops, literals and strings. In the future also structured control words like IF/THEN will be recovered.
 
 An example of SEE LIST :
+
   : LIST   
   BASE   @   >R   DECIMAL   SCR   !   
   [ "SCR # " ] DLITERAL TYPE   SCR   @   .   SCR   @   BLOCK   B/BUF   0000,0000,0000,0010 0   

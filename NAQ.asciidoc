@@ -76,5 +76,5 @@ It is one of my own programs allright, but it is for version 4. REQUIRE turned o
       tar xfz lina-4.0.7.tar.gz
        lina -i $BIN/lina4 $BIN/forth4.lab
 
-You might also try to convert to version 5. Change REQUIRE into WANT may bi be the only thing that is needed.
+You might also try to convert to version 5. Change REQUIRE into WANT may be the only thing that is needed. Then it may not.
  

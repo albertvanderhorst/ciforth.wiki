@@ -62,3 +62,19 @@ I get
 What is that?
 
 That is the negative clock syndrome. If you have a 4 Ghz machine and use a 32 bit Forth you can't count the clockticks in one second without overflow. A 64 bit Forth is more appropriate for such a system. If course 100 MS gives a much more reasonable results too.
+
+Using one of your own programs, I get 
+
+  REQUIRE
+  REQUIRE ? ciforth ERROR # 12 : NOT RECOGNIZED       
+                                       
+What is going on?
+
+It is one of my own programs allright, but it is for version 4. REQUIRE turned out to be a word that was commonly used in a different way. You can install a lina 4 version as lina4
+
+      cd /tmp
+      tar xfz lina-4.0.7.tar.gz
+       lina -i $BIN/lina4 $BIN/forth4.lab
+
+You might also try to convert to version 5. Change REQUIRE into WANT may bi be the only thing that is needed.
+ 

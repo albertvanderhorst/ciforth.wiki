@@ -20,6 +20,7 @@ English introduction
 # [[Integrated Developent Environment|https://forth.hcc.nl/w/Ciforth/IntegratedDevelopentEnvironment?setlang=en]]
 
 Special subjects.
+#[[philosophy behind ciforth|philosophy|]] : philosopy behind ciforth
 # [[NAQ|NAQ]] : Not really a FAQ
 # [[DLL|DLL]] : Microsoft DLL calls
 # [[DLL-calls,-the-internal-working|DLL-calls-internal]] : The internal working of ciforth w.r.t. DLL

@@ -7,17 +7,17 @@ The other chapters are just a reference to the main page.
 English introduction
 
 # [[What is ciforth?|What is ciforth?]]
-# [[Properties|https://forth.hcc.nl/w/Ciforth/eigenschappen?setlang=en]]
-# [[Documentation|https://forth.hcc.nl/w/Ciforth/Documentatie?setlang=en]]
-# [[Testing|https://forth.hcc.nl/w/Ciforth/HetTesten?setlang=en]]
-# [[Real programs|https://forth.hcc.nl/w/Ciforth/RealPrograms?setlang=en]]
-# [[The LAB library mechanism|https://forth.hcc.nl/w/Ciforth/TheLABLibraryMechanism?setlang=en]]
-# [[A drag and drop secret|https://forth.hcc.nl/w/Ciforth/ADragAndDropSecret?setlang=en]]
-# [[Command lines and arguments|https://forth.hcc.nl/w/Ciforth/CommandLinesAndArguments?setlang=en]]
-# [[Saving the system and configuring it|https://forth.hcc.nl/w/Ciforth/SavingTheSystemAndConfiguringIt?setlang=en]]
-# [[Making a  program|https://forth.hcc.nl/w/Ciforth/MakingAProgram?setlang=en]]
-# [[Installation|https://forth.hcc.nl/w/Ciforth/Installation?setlang=en]]
-# [[Integrated Developent Environment|https://forth.hcc.nl/w/Ciforth/IntegratedDevelopentEnvironment?setlang=en]]
+# [[Properties|https://forth.hcc.nl/producten/ciforth.html?start=2]]
+# [[Documentation|https://forth.hcc.nl/producten/ciforth.html?start=3]]
+# [[Testing|https://forth.hcc.nl/producten/ciforth.html?start=4]]
+# [[Real programs|https://forth.hcc.nl/producten/ciforth.html?start=5]]
+# [[The LAB library mechanism|https://forth.hcc.nl/producten/ciforth.html?start=6]]
+# [[A drag and drop secret|https://forth.hcc.nl/producten/ciforth.html?start=7]]
+# [[Command lines and arguments|https://forth.hcc.nl/producten/ciforth.html?start=8]]
+# [[Saving the system and configuring it|https://forth.hcc.nl/producten/ciforth.html?start=9]]
+# [[Making a  program|https://forth.hcc.nl/producten/ciforth.html?start=10]]
+# [[Installation|https://forth.hcc.nl/producten/ciforth.html?start=11]]
+# [[Integrated Developent Environment|https://forth.hcc.nl/producten/ciforth.html?start=12]]
 
 Special subjects.
 #[[philosophy behind ciforth|philosophy|]] : philosopy behind ciforth

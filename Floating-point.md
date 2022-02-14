@@ -1,7 +1,5 @@
-# FLOATING POINT 
-
 **WARNING**: floating point is still somewhat experimental. It is present in snapshot releases after the 5.3.0 release 
-such as the release of october 2017.
+such as the release of october 2017. Expect changes with respect to output and input in particular.
 
 Floating point is available after 
 

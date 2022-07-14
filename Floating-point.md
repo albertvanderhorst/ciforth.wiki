@@ -1,4 +1,4 @@
- It was present in snapshot releases after the 5.3.0 release such as the release of october 2017. 
+ Floating point was present in snapshot releases after the 5.3.0 release such as the release of october 2017. 
 Now it is official since release 5.4
 
 Floating point is available after 

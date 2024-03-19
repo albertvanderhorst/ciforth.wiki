@@ -25,7 +25,7 @@ Special subjects.
 # [[DLL|DLL]] : Microsoft DLL calls
 # [[DLL-calls,-the-internal-working|DLL-calls-internal]] : The internal working of ciforth w.r.t. DLL
 # [[Porting|Porting]] : Compiling an existing program.
-
+# [[Generic howto|Generic]] : Compiling an existing program.
 Library facilities
 
 An overview of all available library facilities can be had by " 1 300 INDEX "

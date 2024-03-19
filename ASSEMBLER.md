@@ -1,4 +1,8 @@
-The assembler
+# The assembler
+
+This is an concise overview.
+The assembler is meticulously documented in its chapter in the ciforth documentation. It is in now way dependant on a particular version.
+
 
 The assembler that is available in forth.lab supports all instructions of the Pentium I. 
 It is based on the postit-fixup principle explained in the ciasdis package and it is compatible with it. However while ciasdis makes it impossible to assemble a wrong instruction, the assembler built in into ciforth has no error detection, basically anything goes. This is no problem if the goal is to run assembler code that has previously been tested by ciasdis.

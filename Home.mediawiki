@@ -1,6 +1,8 @@
 The introduction is a copy of a wiki at https://forth.hcc.nl/w/ciforth/ciforth
 with addition of special subjects, some still T.B.S.
 
+# All the links to forth.hcc.nl are now broken. I plan to make this wiki the main page and have hcc directs to here. 
+
 I've copied only the first section to the github wiki.
 The other chapters are just a reference to the main page.
 

@@ -14,6 +14,8 @@ The second parameter must not be of the form 5.5.5,
 that is reserved for the supplier, but your free to
 invent your own identification.
 A cvs-version number of the ci86.gnr, your initials or a date is okay.
+The result is e.g. **wina32-23may01.zip** , i.e. the executable, and fitting documentation and library, ready to run in the working directory.
+
 The phrase "beta" appears in the signon message.
 
 If it fails during testing you can do, in itself:

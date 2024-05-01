@@ -43,3 +43,8 @@ e.g. " LOCATE PRIME? ".
 # [[Multi-tasking]] : Cooperative and preemptive multitasking
 # [[Scripting]] : Auxiliaries for scripts and stand alone programs
 # [[SEE]] : Decompiler
+
+Building
+# [[ How to lina]] How to build lina with library and documentation.
+# [[ How to wina]] How to build lina with library and documentation.
+# [[ How to generic ]] How to build the generic system 

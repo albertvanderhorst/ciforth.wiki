@@ -1,4 +1,4 @@
-# How to build a wina64 release including documentation.
+# How to build a wina release including documentation.
 The build system is Linux, e.g.  I used Ubuntu 22.04. 
 Consult the general buildinfo for problems.
 

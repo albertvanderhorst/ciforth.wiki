@@ -22,7 +22,7 @@ After the call we have that :
 ### Auxiliary functions                          
 Compare item N1 and N2. 
 
-Return item ``N1'' IS lower and not equal than item ``N2``
+Return "N1 IS lower than and not equal to item N2"
 
 `DEFER *<   (n1 n2 -- flag)`
                                                     

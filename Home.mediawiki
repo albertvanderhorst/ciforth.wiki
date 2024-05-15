@@ -9,17 +9,17 @@ The other chapters are just a reference to the main page.
 English introduction
 
 # [[What is ciforth?|What is ciforth?]]
-# [[Properties|https://forth.hcc.nl/producten/ciforth.html?start=2]]
-# [[Documentation|https://forth.hcc.nl/producten/ciforth.html?start=3]]
-# [[Testing|https://forth.hcc.nl/producten/ciforth.html?start=4]]
-# [[Real programs|https://forth.hcc.nl/producten/ciforth.html?start=5]]
-# [[The LAB library mechanism|https://forth.hcc.nl/producten/ciforth.html?start=6]]
-# [[A drag and drop secret|https://forth.hcc.nl/producten/ciforth.html?start=7]]
-# [[Command lines and arguments|https://forth.hcc.nl/producten/ciforth.html?start=8]]
-# [[Saving the system and configuring it|https://forth.hcc.nl/producten/ciforth.html?start=9]]
-# [[Making a  program|https://forth.hcc.nl/producten/ciforth.html?start=10]]
-# [[Installation|https://forth.hcc.nl/producten/ciforth.html?start=11]]
-# [[Integrated Developent Environment|https://forth.hcc.nl/producten/ciforth.html?start=12]]
+# [[Properties|Properties]]
+# [[Documentation|Documentation]]
+# [[Testing|Testing]]
+# [[Real programs|Real programs]]
+# [[The LAB library mechanism|LAB library]]
+# [[A drag and drop secret|Drag and drop]]
+# [[Command lines and arguments|Command line and arguments]]
+# [[Saving the system and configuring it|Save the system and conguring it]]
+# [[Making a  program|Making a  program]]
+# [[Installation|Installation]]
+# [[Integrated Developent Environment|Integrated Developent Environment]]
 
 Special subjects.
 #[[philosophy behind ciforth|philosophy|]] : philosopy behind ciforth

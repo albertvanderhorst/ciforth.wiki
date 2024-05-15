@@ -8,7 +8,7 @@ Expect to install more utilities e.g. info.
 
 do
 
-  ` make RELEASE64ZIP VERSION=5d205`
+  ` make LINA64ZIP VERSION=5d205`
 
 The second parameter must not be of the form 5.5.5,
 that is reserved for the supplier, but your free to

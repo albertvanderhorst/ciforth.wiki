@@ -1,5 +1,5 @@
-The introduction is a copy of a wiki at https://forth.hcc.nl/w/ciforth/ciforth
-with addition of special subjects, some still T.B.S.
+The introduction is copied from a wiki at https://forth.hcc.nl/w/ciforth/ciforth that is now a dead link.
+It has been completed with special subjects, some still T.B.S.
 
 English introduction
 

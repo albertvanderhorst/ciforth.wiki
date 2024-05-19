@@ -1,11 +1,6 @@
 The introduction is a copy of a wiki at https://forth.hcc.nl/w/ciforth/ciforth
 with addition of special subjects, some still T.B.S.
 
-# All the links to forth.hcc.nl are now broken. I plan to make this wiki the main page and have hcc directs to here. 
-
-I've copied only the first section to the github wiki.
-The other chapters are just a reference to the main page.
-
 English introduction
 
 # [[What is ciforth?|What is ciforth?]]
@@ -30,7 +25,7 @@ Special subjects.
 # [[Generic howto|Generic]] : Compiling an existing program.
 Library facilities
 
-An overview of all available library facilities can be had by " 1 300 INDEX "
+An overview of all available library facilities can be had by " 1 1000 INDEX "
 Some words are perfectly usable from the comment in the blocks, which can be viewed by
 e.g. " LOCATE PRIME? ".
 # [[MERGE-SORT]] : A sort facility for linked lists  

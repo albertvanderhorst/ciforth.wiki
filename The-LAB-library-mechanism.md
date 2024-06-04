@@ -10,8 +10,8 @@ An other solution is to put those two together in a small file **niptuck.frt** i
 There is no end to this either, and the special directory presents a problem to the installation as well as the user,
 and the solutions are probably system-dependant. In MS-DOS you would use environment variables, in MS-Windows the registry.
 
-The library mechanism such as used in ciforth has the effect that it is possible to load those two definitions while ciforth needs to know the where abouts of merely one file
-(the "lab" file). (In the section configuration we will see a system-independant solution for the configuring of ciforth.)
+The library mechanism such as used in ciforth has the effect that it is possible to load those two definitions while ciforth needs to know the where abouts of merely one file (the "lab" file). 
+(In the section configuration we will see a system-independant solution for the configuring of ciforth.)
 In fact it is very simple. The file is subdivided in blocks of 16 lines. The first line of every block is an index line and contains 
 in comment the names of the words that are defined in the block:
 
@@ -31,9 +31,11 @@ If we want to load a program that uses **TUCK** , we put the line
 
      WANT TUCK
 
-up front, or in an over-all load-file. Forth inspects all index-lines and loads the first block where the word **TUCK** is present in the index line.
-The fun starts for real, if you realize that in this block too **WANT** can be used.
-What if the definition of **TUCK** would comprise 5 blocks? Then we just put **TUCK** in the header of the next 5 blocks. The effect is that the 5 next blocks are compiled, until finally in the last block **TUCK** is defined. (In the newer versions **TUCK** is in the kernel.)
+up front, or in an over-all load-file. The first thing WANT does is look whether **TUCK** is already present. It may have been loaded already, or **TUCK** was added to a new version. Then it does nothing.
+ Forth inspects all index-lines and loads the first block where the word **TUCK** is present in the index line.
+
+What if the definition of **TUCK** require auxiliary words that comprise 5 blocks? Then we just put **TUCK** in the header of the next 5 blocks. The effect is that the 5 next blocks are compiled, until finally in the last block **TUCK** is defined. 
+The fun starts for real, if you realize that in these blocks too **WANT** can be used.
 It could be that a word needs to be coded differently for Windows and Linux. This will be treated using the example of passing arguments.
 
 Note that orginally **WANT** was called **REQUIRE**

@@ -4,7 +4,8 @@ The command
 
     WANT MEASURE-PRIME
 
-executes the original Byte prime benchmarks from August 1980
+executes the original Byte prime benchmarks from August 1980.
+It also prints the timing.
 
 The command
 

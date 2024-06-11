@@ -31,6 +31,7 @@ e.g. " LOCATE PRIME? ".
 # [[MERGE-SORT]] : A sort facility for linked lists  
 # [[ASSEMBLER]] : The Pentium assembler
 # [[QSORT]] : A general purpose sort for structs
+# [[BIN-SEARCH]] : A general purpose binary search
 # [[Integer arithmetic]] : Some special functions
 # [[Modulo arithmetic]] : Operations modulo a fixed number
 # [[Floating point]] : Floating Point

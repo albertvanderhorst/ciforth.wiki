@@ -1,4 +1,4 @@
-# 
+# How to export generic sources
 
 The source of the system is exported by 
 

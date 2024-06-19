@@ -6,6 +6,7 @@ English introduction
 # [[What is ciforth?|What is ciforth?]]
 # [[Properties|Properties]]
 # [[Documentation|Documentation]]
+# [[How to use the documentation|How to used the documentation]]
 # [[Testing|Testing]]
 # [[Real programs|Real programs]]
 # [[The LAB library mechanism|LAB library]]

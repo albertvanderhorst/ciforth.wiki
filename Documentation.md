@@ -8,7 +8,7 @@ Or "this section only applies whenever files have an owner,
 like on Linux or Windows versions after Windows 95.".
 
 The solutions that I have chosen, is to not write the documentation but generate it
-from a single source file (together with the tests).
+from a single source file (together with the assembler source and the tests).
 
 So the source file cannot be assembled directly.
 It means that at the place where the code of for example the word **DROP** resides,

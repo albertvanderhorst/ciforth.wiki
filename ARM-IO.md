@@ -8,12 +8,13 @@ You must refer to the elaborate documentation for the SOC.
 *     0 CONFIG ?ARa     \ Orangepi one plus  H6
 *     0 CONFIG ?ARb     \ Orangepi 800       RK3399 
 Each configuration item is disabled.
-If you have one of these SBC's you must enable them by
+If you have one of these SBC's you must enable them 
+in front of your code for e.g. by
    `1 CONFIG ?ARa `
-in front of your code for e.g. the Orange pi one plus.
+ the Orange pi one plus.
 
-* `_input N setfunction : put the io on input`
-* `_output N setfunction : put the io on output`
+* `_input N set-function : put the io on input`
+* `_output N set-function : put the io on output`
 * `N gpio-on : put the io pin on`
 * `N gpio-off : put the io pin off`
 * `gpio-in : read the io pin `

@@ -40,6 +40,7 @@ e.g. " LOCATE PRIME? ".
 # [[Multi-tasking]] : Cooperative and preemptive multitasking
 # [[Scripting]] : Auxiliaries for scripts and stand alone programs
 # [[SEE]] : Decompiler
+# [[ARM IO]] : How to use io on arm ("pi") hardware.
 
 Building
 # [[ How to lina]] How to build lina with library and documentation.

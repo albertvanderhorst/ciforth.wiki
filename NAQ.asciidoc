@@ -1,5 +1,9 @@
 This is instead of a FAQ : never asked questions. Nobody ever has asked those questions, but I throw these answers at you because you may need to know.
 
+I'm used to getting commands back with "cursor up". Why doesn't this work?
+
+In wina it does work, thanks to MS-Windows. In lina you can do `` rlwrap lina ''.
+
 Why doesn't INCLUDE work?
 
 Apparently you use an older version. Finally INCLUDE has been made a standard word. Anyhow you can try '' lina -e'' or `` WANT INCLUDE '' in older versions, explained in the tutorial chapter for your brand of ciforth.

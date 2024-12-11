@@ -20,3 +20,10 @@ An example of SEE LIST :
 
 As can be seen from this example, there is a good chance that cut and paste from the decompiled code works.
 
+Sometimes we have an address where code resides, resulting from 
+
+    'DEFINITION >DFA @
+
+These can handled by 
+
+   ( pointer) CRACK-COLON

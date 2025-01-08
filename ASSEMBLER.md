@@ -1,7 +1,7 @@
 # The assembler
 
 This is an concise overview.
-The assembler is meticulously documented in its chapter in the ciforth documentation. It is in now way dependant on a particular version.
+The assembler is meticulously documented in its chapter in the ciforth documentation. It is in no way dependant on a particular version.
 
 
 The assembler that is available in forth.lab supports all instructions of the Pentium I. 
@@ -10,8 +10,8 @@ It is based on the postit-fixup principle explained in the ciasdis package and i
 An assembler instruction goes through three stages:
 
   - the opcode, which moves HERE 
-  - fixups, they fill in fields in the opcode so beneath here
-  - commaers, (one or more), data that is added, immediate or addresses
+  - fixups, they fill in fields in the opcode so beneath HERE
+  - commaers, (zero, one or more), data that is added, immediate or addresses. Unless absent, it moves HERE.
 
 Add the assembler by 
   "ASSEMBLERi86" WANTED 

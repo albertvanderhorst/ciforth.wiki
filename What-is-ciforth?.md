@@ -25,3 +25,6 @@ We know subroutine threaded, direct threaded and indirect threaded Forth's,
 in order of speed and reverse order of flexibility.
 ciforth is indirect threaded. This is related to an other meaning of ciforth:
 computer intelligence Forth. It must be a Forth that can understand itself and modify itself.
+
+P.S. A later development are common ARM, and common riscV sources. They are added in the RELEASES,
+with executable, source and documentation, allbeith it is not present this github archive.

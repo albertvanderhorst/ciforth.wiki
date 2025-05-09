@@ -17,3 +17,7 @@ The file **output** is now compared to the expected output that is also generate
 If there are no difference, everything is all right. This is called a regression test,
 if it is run diligently after every change.
 Redirection works for MSDOS, Linux and Windows.
+
+Forth is an interpreter. That means that after an error, Forth doesn't end, but displays 
+an error message and receives more input. That means that all exceptions and errors can be 
+be tested. Of course it will. Regression tests that test errors are rare as far as I can tell.

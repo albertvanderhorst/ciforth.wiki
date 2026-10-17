@@ -22,13 +22,14 @@ Special subjects.
 # [[NAQ|NAQ]] : Not really a FAQ
 # [[DLL|DLL]] : Microsoft DLL calls
 # [[DLL-calls,-the-internal-working|DLL-calls-internal]] : The internal working of ciforth w.r.t. DLL
-# [[Porting|Porting]] : Compiling an existing program.
+# [[Porting|Porting]] : Make portable programs.
 # [[Generic howto|Generic]] : Compiling an existing program.
 Library facilities
 
 An overview of all available library facilities can be had by " 1 1000 INDEX "
 Some words are perfectly usable from the comment in the blocks, which can be viewed by
 e.g. " LOCATE PRIME? ".
+# [[class]] : The most simple object facility anywhere
 # [[MERGE-SORT]] : A sort facility for linked lists  
 # [[ASSEMBLER]] : The Pentium assembler
 # [[QSORT]] : A general purpose sort for structs

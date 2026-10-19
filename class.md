@@ -50,7 +50,6 @@ Now _eleven+_ is the object.
 
 `field1 . 11 OK field2 . 12 OK`
 
-More action are possible with the same offset:
 
 `_ class mystruct2             \ mystruct2 is the class name`
 
@@ -58,7 +57,8 @@ More action are possible with the same offset:
 
 `            ( par ) ,`
 
-`       M: field! ! M;`
+`       M: field! ! M;   \ More methods can be made to on the same field :`
+
 
 `       M: field@ @ M;`
 
@@ -66,3 +66,6 @@ More action are possible with the same offset:
 
 `endclass`
 
+The field offsets are derived from the protype and must be constants so use **, 2, F,** or a fixed amount of **ALLOT**.
+
+The last fields can be of variable length.
